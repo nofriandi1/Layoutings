@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.example.layoutings.app-merged_res-29:/layout_activity_splash_screen.xml.flat",
+        "source": "com.example.layoutings.app-main-31:/layout/activity_splash_screen.xml"
+    },
+    {
+        "merged": "com.example.layoutings.app-merged_res-29:/drawable_logo.png.flat",
+        "source": "com.example.layoutings.app-main-31:/drawable/logo.png"
+    },
+    {
+        "merged": "com.example.layoutings.app-merged_res-29:/layout_activity_komentar.xml.flat",
+        "source": "com.example.layoutings.app-main-31:/layout/activity_komentar.xml"
+    },
+    {
+        "merged": "com.example.layoutings.app-merged_res-29:/layout_activity_about.xml.flat",
+        "source": "com.example.layoutings.app-main-31:/layout/activity_about.xml"
+    },
+    {
+        "merged": "com.example.layoutings.app-merged_res-29:/layout_activity_register.xml.flat",
+        "source": "com.example.layoutings.app-main-31:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.example.layoutings.app-merged_res-29:/layout_activity_profil.xml.flat",
+        "source": "com.example.layoutings.app-main-31:/layout/activity_profil.xml"
+    },
+    {
+        "merged": "com.example.layoutings.app-merged_res-29:/layout_activity_nilai_wawancara.xml.flat",
+        "source": "com.example.layoutings.app-main-31:/layout/activity_nilai_wawancara.xml"
+    },
+    {
+        "merged": "com.example.layoutings.app-merged_res-29:/layout_activity_main.xml.flat",
+        "source": "com.example.layoutings.app-main-31:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.layoutings.app-merged_res-29:/drawable_gedung.png.flat",
+        "source": "com.example.layoutings.app-main-31:/drawable/gedung.png"
+    }
+]

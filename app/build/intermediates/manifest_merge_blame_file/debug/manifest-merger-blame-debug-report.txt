@@ -1,0 +1,127 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.layoutings"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+8-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml
+9        android:targetSdkVersion="33" />
+9-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml
+10
+11    <permission
+11-->[androidx.core:core:1.9.0] C:\Users\USER\.gradle\caches\transforms-3\d53e7a873ba907dea2c671d6f503a427\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+12        android:name="com.example.layoutings.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.9.0] C:\Users\USER\.gradle\caches\transforms-3\d53e7a873ba907dea2c671d6f503a427\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.9.0] C:\Users\USER\.gradle\caches\transforms-3\d53e7a873ba907dea2c671d6f503a427\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="com.example.layoutings.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.9.0] C:\Users\USER\.gradle\caches\transforms-3\d53e7a873ba907dea2c671d6f503a427\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.9.0] C:\Users\USER\.gradle\caches\transforms-3\d53e7a873ba907dea2c671d6f503a427\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+16
+17    <application
+17-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:4:5-31:19
+18        android:allowBackup="true"
+18-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:5:9-35
+19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+19-->[androidx.core:core:1.9.0] C:\Users\USER\.gradle\caches\transforms-3\d53e7a873ba907dea2c671d6f503a427\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+20        android:debuggable="true"
+21        android:label="Layoutings"
+21-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:6:9-35
+22        android:supportsRtl="true"
+22-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:7:9-35
+23        android:testOnly="true"
+24        android:theme="@style/Theme.Layoutings" >
+24-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:8:9-48
+25
+26        <!-- Activity pertama yang dijalankan -->
+27        <activity
+27-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:11:9-18:20
+28            android:name="com.example.layoutings.SplashScreen"
+28-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:12:13-41
+29            android:exported="true" >
+29-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:13:13-36
+30            <intent-filter>
+30-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:14:13-17:29
+31                <action android:name="android.intent.action.MAIN" />
+31-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:15:17-69
+31-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:15:25-66
+32
+33                <category android:name="android.intent.category.LAUNCHER" />
+33-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:16:17-77
+33-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:16:27-74
+34            </intent-filter>
+35        </activity>
+36        <activity
+36-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:20:9-75
+37            android:name="com.example.layoutings.MainActivity"
+37-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:20:19-47
+38            android:exported="false" />
+38-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:20:48-72
+39        <activity
+39-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:21:9-22:58
+40            android:name="com.example.layoutings.ProfilActivity"
+40-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:21:19-49
+41            android:exported="false"
+41-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:21:50-74
+42            android:parentActivityName="com.example.layoutings.MainActivity" />
+42-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:22:13-55
+43        <activity
+43-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:23:9-24:58
+44            android:name="com.example.layoutings.RegisterActivity"
+44-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:23:19-51
+45            android:exported="false"
+45-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:23:52-76
+46            android:parentActivityName="com.example.layoutings.MainActivity" />
+46-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:24:13-55
+47        <activity
+47-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:25:9-26:58
+48            android:name="com.example.layoutings.NilaiWawancara"
+48-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:25:19-49
+49            android:exported="false"
+49-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:25:50-74
+50            android:parentActivityName="com.example.layoutings.MainActivity" />
+50-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:26:13-55
+51        <activity
+51-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:27:9-28:58
+52            android:name="com.example.layoutings.AboutActivity"
+52-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:27:19-48
+53            android:exported="false"
+53-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:27:49-73
+54            android:parentActivityName="com.example.layoutings.MainActivity" />
+54-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:28:13-55
+55        <activity
+55-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:29:9-30:58
+56            android:name="com.example.layoutings.KomentarActivity"
+56-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:29:19-51
+57            android:exported="false"
+57-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:29:52-76
+58            android:parentActivityName="com.example.layoutings.MainActivity" />
+58-->C:\Users\USER\AndroidStudioProjects\Layoutings\app\src\main\AndroidManifest.xml:30:13-55
+59
+60        <provider
+60-->[androidx.emoji2:emoji2:1.2.0] C:\Users\USER\.gradle\caches\transforms-3\f46466d79b8771164c4957867705ee6e\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+61            android:name="androidx.startup.InitializationProvider"
+61-->[androidx.emoji2:emoji2:1.2.0] C:\Users\USER\.gradle\caches\transforms-3\f46466d79b8771164c4957867705ee6e\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+62            android:authorities="com.example.layoutings.androidx-startup"
+62-->[androidx.emoji2:emoji2:1.2.0] C:\Users\USER\.gradle\caches\transforms-3\f46466d79b8771164c4957867705ee6e\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+63            android:exported="false" >
+63-->[androidx.emoji2:emoji2:1.2.0] C:\Users\USER\.gradle\caches\transforms-3\f46466d79b8771164c4957867705ee6e\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+64            <meta-data
+64-->[androidx.emoji2:emoji2:1.2.0] C:\Users\USER\.gradle\caches\transforms-3\f46466d79b8771164c4957867705ee6e\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+65                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+65-->[androidx.emoji2:emoji2:1.2.0] C:\Users\USER\.gradle\caches\transforms-3\f46466d79b8771164c4957867705ee6e\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+66                android:value="androidx.startup" />
+66-->[androidx.emoji2:emoji2:1.2.0] C:\Users\USER\.gradle\caches\transforms-3\f46466d79b8771164c4957867705ee6e\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+67            <meta-data
+67-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\USER\.gradle\caches\transforms-3\f6b8fa54a01525b1869c7ed54a11a4ed\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+68                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+68-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\USER\.gradle\caches\transforms-3\f6b8fa54a01525b1869c7ed54a11a4ed\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+69                android:value="androidx.startup" />
+69-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\USER\.gradle\caches\transforms-3\f6b8fa54a01525b1869c7ed54a11a4ed\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+70        </provider>
+71    </application>
+72
+73</manifest>
